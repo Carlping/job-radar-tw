@@ -8,9 +8,9 @@
     "deploy": "npm run build && npx wrangler pages deploy public"
   },
   "devDependencies": {
-    "wrangler": "^4.130.0"
+    "wrangler": "^4.177.0"
   },
   "dependencies": {
-    "@cloudflare/pages-plugin-cloudflare-access": "^1.0.5"
+    "@cloudflare/pages-plugin-cloudflare-access": "^1.0.7"
   }
 }
