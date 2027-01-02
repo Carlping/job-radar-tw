@@ -73,9 +73,19 @@ uv run --frozen --extra dev python scripts/check.py
 ## Pull requests
 
 - Make one change per pull request.
+- In the commit message, write the change in the first line. Write the reason in the body.
 - In the description, state the problem, the new behavior, and how you tested it.
 - Say clearly if the change touches config, migrations, secrets, or the
   notification format.
+- Do not approve your own work. If a change has more than 200 lines, or changes
+  scoring, notifications, or this file, ask a reviewer that did not write it.
+  Prefer a model from a different company. Post the result on the pull request.
+
+## Model choice
+
+- Use a low-cost model for simple, repeated work.
+- Use a strong model for design and judgment.
+- Do not use the cheapest model to read web pages or job postings.
 
 ## When you are blocked
 
